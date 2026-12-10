@@ -4,7 +4,7 @@ Last updated 10 December 2026 · Also in the app: Settings → Privacy.
 
 **Tapwise uses Android's Accessibility service only to perform the taps and swipes you set up. It does not read, collect or share what's on your screen or what you type. No account. No ads. Your setups stay on this phone unless you export them.**
 
-Tapwise is made by [Anan Technology LLC, legal address — docs/21 #8] ("we").
+Tapwise is made by ANAN SUHAIL AREF ALMASRI, 1630 NW 19th St Unit 710, Miami, FL 33125-1879, United States ("we").
 
 ## 1. What we collect
 
@@ -57,4 +57,4 @@ If this policy changes, we will update it here and change the date above. If Tap
 
 ## 10. Contact
 
-[support email — docs/21 #5] · [Anan Technology LLC, postal address — docs/21 #8]
+tapwise@ananalmasri.com · ANAN SUHAIL AREF ALMASRI, 1630 NW 19th St Unit 710, Miami, FL 33125-1879, United States
